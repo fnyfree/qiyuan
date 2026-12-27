@@ -31,3 +31,7 @@ js/glsl.js      着色器：建筑外景、走廊与人形、胶片后期
 js/engine.js    WebGL2 渲染引擎
 js/audio.js     Web Audio 合成音效
 ```
+
+## 许可证
+
+本项目的原创代码和文档采用 [MIT 许可证](LICENSE)。第三方材料和依赖沿用各自的许可证。
